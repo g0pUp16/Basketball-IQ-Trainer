@@ -1,0 +1,23 @@
+{
+  "id": "closeout_001",
+  "title": "Hard Closeout Read",
+  "startNodeId": "n1",
+  "nodes": {
+    "n1": {
+      "prompt": "Wing catch. Defender closes hard from your right. Help is at the nail. 12 on shot clock.",
+      "choices": [
+        { "id": "c1", "label": "Catch & shoot", "to": "end", "grade": "ok", "score": 6, "feedback": "Makeable, but likely contested because of the hard closeout." },
+        { "id": "c2", "label": "Attack baseline", "to": "n2", "grade": "good", "score": 10, "feedback": "Great: baseline beats the angle and forces rotation." },
+        { "id": "c3", "label": "Attack middle", "to": "end", "grade": "bad", "score": 2, "feedback": "Risky: nail help is sitting there; higher turnover chance." }
+      ]
+    },
+    "n2": {
+      "prompt": "You beat him baseline. Low man rotates. Corner lifts.",
+      "choices": [
+        { "id": "c4", "label": "Drop-off pass", "to": "end", "grade": "good", "score": 10, "feedback": "Correct: hit the dunker spot / drop-off." },
+        { "id": "c5", "label": "Floater", "to": "end", "grade": "ok", "score": 6, "feedback": "Makeable, but lower % than the drop-off." }
+      ]
+    },
+    "end": { "prompt": "Possession ends.", "choices": [] }
+  }
+}
